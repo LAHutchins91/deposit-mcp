@@ -1,1 +1,1 @@
-export const DEPOSIT_VERSION = "0.1.0";
+export const DEPOSIT_VERSION = "1.0.4";

@@ -12,7 +12,7 @@ describe("packaging", () => {
     const server = JSON.parse(read("server.json")) as { name: string; version: string; websiteUrl?: string; remotes: Array<{ type: string; url: string }> };
     expect(server.name).toBe("io.github.LAHutchins91/deposit");
     expect(server.version).toBe(DEPOSIT_VERSION);
-    expect(server.websiteUrl).toBe("https://deposit.ouroborosapps.com");
+    expect(server.websiteUrl).toBe("https://ouroborosapps.com/docs/deposit");
     expect(server.remotes).toEqual([{ type: "streamable-http", url: "https://deposit.ouroborosapps.com/mcp" }]);
     const docker = read("Dockerfile");
     expect(docker).toContain("FROM node:22-alpine AS build");

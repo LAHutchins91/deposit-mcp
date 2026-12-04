@@ -3,7 +3,7 @@
   "name": "io.github.LAHutchins91/deposit",
   "title": "Deposit by Ouroboros Apps",
   "description": "Freelance deposit and payment schedule for AI assistants",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://ouroborosapps.com/docs/deposit",
   "repository": {
     "url": "https://github.com/LAHutchins91/deposit-mcp",
@@ -11,14 +11,14 @@
   },
   "icons": [
     {
-      "src": "https://deposit-continuity2.vercel.app/logo.jpg",
+      "src": "https://deposit.ouroborosapps.com/logo.jpg",
       "mimeType": "image/jpeg"
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://deposit-continuity2.vercel.app/mcp"
+      "url": "https://deposit.ouroborosapps.com/mcp"
     }
   ]
 }
